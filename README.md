@@ -5,7 +5,7 @@ A modern Todo List mobile application built with **Flutter**, using **Riverpod**
 <h2 align="center">📸 App Preview</h2>
 
 <p align="center">
-  <img src="todo-app.png" alt="Flutter Todo App" width="800">
+  <img src="todo_app.jpg" alt="Flutter Todo App" width="800">
 </p>
 
 ## ✨ Features
